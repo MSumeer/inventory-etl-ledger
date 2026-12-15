@@ -1,0 +1,6 @@
+.env
+*.csv
+!sample_data/sample_purchases.csv
+*.sql.bak
+*.dump
+.DS_Store

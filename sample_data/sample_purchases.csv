@@ -1,0 +1,13 @@
+raw_batch_ref,raw_set_number,raw_set_name,raw_theme,raw_rrp_gbp,raw_source_name,raw_source_type,raw_purchase_date,raw_quantity,raw_gross_spend_gbp,raw_discount_gbp,raw_condition
+BATCH-2024-001,75301,Luke Skywalker's X-Wing Fighter,Star Wars,44.99,Argos,Retailer,2024-04-05,2,89.98,13.50,NISB
+BATCH-2024-002,75301,Luke Skywalker's X-Wing Fighter,Star Wars,44.99,Amazon UK,Retailer,06/04/2024,3,134.97,20.25,NISB
+BATCH-2024-003,10302,Optimus Prime,Icons,159.99,LEGO Store,Retailer,2024-07-18,1,159.99,16.00,NISB
+BATCH-2024-004,42154,2022 Ford GT,Technic,104.99,Smyths Toys,Retailer,14/09/2024,2,209.98,31.50,NISB
+BATCH-2024-005,21330,Home Alone,Ideas,259.99,John Lewis,Retailer,2024-11-29,1,259.99,39.00,NISB
+BATCH-2025-006,76240,Batmobile Tumbler,DC,229.99,eBay UK,Marketplace,12/01/2025,1,195.00,9.75,Damaged-Box
+BATCH-2025-007,10316,The Lord of the Rings: Rivendell,Icons,429.99,LEGO Store,Retailer,2025-03-22,1,429.99,43.00,NISB
+BATCH-2025-008,75355,X-Wing Starfighter UCS,Star Wars,209.99,Amazon UK,Retailer,05/04/2025,1,209.99,25.00,NISB
+BATCH-2025-009,75355,X-Wing Starfighter UCS,Star Wars,209.99,Amazon UK,Retailer,2025-04-06,2,419.98,50.00,NISB
+BATCH-2025-010,42171,Mercedes-AMG F1 W14 E Performance,Technic,189.99,Costco UK,Retailer,19/08/2025,2,339.98,17.00,NISB
+BATCH-2026-011,10326,Natural History Museum,Icons,259.99,John Lewis,Retailer,2026-02-14,1,259.99,26.00,NISB
+BATCH-2026-012,75382,TIE Interceptor UCS,Star Wars,199.99,LEGO Store,Retailer,10/05/2026,1,199.99,20.00,NISB
