@@ -1,6 +1,6 @@
 # inventory-etl-ledger
 PostgreSQL Database Toy inventory tracker with idempotent CSV-to-production ETL, UK tax-year logic (6 Apr – 5 Apr), and multi-year P&amp;L analytics.
-# UK Sole-Trader Inventory & Financial Ledger (PostgreSQL 18)
+# Inventory & Financial Ledger (PostgreSQL 18)
 
 An audit-ready relational database and idempotent ETL pipeline built in **PostgreSQL 18** and **PL/pgSQL** to replace manual spreadsheets for a UK sole-trader toy reselling business.
 
